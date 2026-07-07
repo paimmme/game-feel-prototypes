@@ -5,6 +5,7 @@ import { Input } from '@core/input';
 import { DebugPanel } from '@core/debug';
 import { CelesteScene } from '@prototypes/celeste/index';
 import { HadesScene } from '@prototypes/hades/index';
+import { KirbyScene } from '@prototypes/kirby/index';
 
 // ── Bootstrap ──
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
@@ -20,6 +21,7 @@ type ProtoFactory = () => Scene;
 const prototypes: Record<string, { name: string; factory: ProtoFactory }> = {
   celeste: { name: 'Celeste', factory: () => new CelesteScene() },
   hades: { name: 'Hades', factory: () => new HadesScene() },
+  kirby: { name: 'Kirby', factory: () => new KirbyScene() },
 };
 
 // ── Prototype switch via top-bar buttons ──
@@ -46,10 +48,11 @@ document.querySelectorAll('.proto-btn').forEach(btn => {
   });
 });
 
-// Keyboard shortcut to switch: 1=Celeste, 2=Hades
+// Keyboard shortcut to switch: 1=Celeste, 2=Hades, 3=Kirby
 window.addEventListener('keydown', (e) => {
   if (e.key === '1') switchTo('celeste');
   else if (e.key === '2') switchTo('hades');
+  else if (e.key === '3') switchTo('kirby');
 });
 
 // ── Start ──
