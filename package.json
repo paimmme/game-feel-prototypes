@@ -1,0 +1,16 @@
+{
+  "name": "game-feel-prototypes",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Game feel prototyping sandbox — Celeste, Hades, and beyond",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
